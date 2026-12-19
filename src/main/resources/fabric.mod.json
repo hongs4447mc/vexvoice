@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vexvoice",
+  "version": "0.1.8+mc1.21.11",
+  "name": "VexVoice Commander",
+  "description": "Server-side voice-command extension for VexBot using the Simple Voice Chat server API.",
+  "authors": ["Hongs"],
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "voicechat": ["com.hongs.vexvoice.VexVoicePlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "vexbot": ">=3.3.16",
+    "fabric-api": "*",
+    "voicechat_api": ">=2.6.20"
+  }
+}
